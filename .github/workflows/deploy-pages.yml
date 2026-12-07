@@ -37,6 +37,20 @@ jobs:
         run: |
           mkdir -p _site
           cp index.html _site/index.html
+      - name: Bundle all Verity 5.3 Normal builds
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p _normal
+          gh release download Final --repo "$GITHUB_REPOSITORY" --pattern '*-Normal.mcaddon' --dir _normal
+          mapfile -t files < <(find _normal -maxdepth 1 -type f -name '*.mcaddon' | sort)
+          if [ "${#files[@]}" -ne 4 ]; then
+            echo "Expected 4 Normal builds from Verity 5.3, found ${#files[@]}."
+            printf '%s\n' "${files[@]}"
+            exit 1
+          fi
+          zip -j -q -9 _site/The-Verity-Mod-5.3-All-Normal-Versions.zip "${files[@]}"
+          ls -lh _site/The-Verity-Mod-5.3-All-Normal-Versions.zip
       - name: Upload website files
         uses: actions/upload-pages-artifact@v3
         with:
