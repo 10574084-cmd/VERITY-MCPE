@@ -47,6 +47,12 @@ p{margin:8px 0}
 .chip.normal{background:#eff5fb;border-color:#ccdeef;color:#315d83}
 .download{display:inline-flex;align-items:center;justify-content:center;gap:7px;align-self:flex-start;background:#315d83;color:#fff;border:1px solid #244b70;border-radius:5px;padding:8px 12px;font-size:12px;font-weight:bold}
 .download:hover{background:#244b70;text-decoration:none}
+.bulk-download{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:15px;padding:15px;border:1px solid #c8d9e7;border-radius:7px;background:#f3f8fc}
+.bulk-copy{min-width:220px;flex:1}
+.bulk-copy strong{display:block;color:#244b70;font-size:14px}
+.bulk-copy p{margin:4px 0;color:#617487;font-size:12px}
+.bulk-button{display:inline-flex;align-items:center;justify-content:center;background:#315d83;color:#fff;border:1px solid #244b70;border-radius:5px;padding:9px 13px;font-size:12px;font-weight:bold;white-space:nowrap}
+.bulk-button:hover{background:#244b70;text-decoration:none}
 .section-heading{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:12px}
 .section-heading h2{margin:0}
 .count{font-size:12px;color:var(--muted)}
@@ -90,6 +96,7 @@ footer a{font-weight:bold}
       <a href="#home">HOME</a>
       <a href="#latest">LATEST VERSION</a>
       <a href="#versions">ALL VERSIONS</a>
+      <a href="#all-normal">ALL NORMAL ZIP</a>
       <a href="https://github.com/10574084-cmd/VERITY-MCPE/releases" target="_blank" rel="noopener">GITHUB RELEASES ↗</a>
     </nav>
   </header>
@@ -116,6 +123,14 @@ footer a{font-weight:bold}
     <div id="latestDescription" class="small-note"></div>
     <div id="latestAssets" class="grid" style="margin-top:14px">
       <div class="loading">Connecting to GitHub Releases…</div>
+    </div>
+    <div class="bulk-download" id="all-normal">
+      <div class="bulk-copy">
+        <strong>All Normal builds · Verity 5.3</strong>
+        <p>One ZIP with the four Normal .mcaddon files for Minecraft Bedrock 26.30, 26.40, 26.50 and 26.60. Optimized builds are not included.</p>
+        <span class="file-meta">4 files · ZIP archive</span>
+      </div>
+      <a class="bulk-button" href="The-Verity-Mod-5.3-All-Normal-Versions.zip" download>↓ Download all Normal (.ZIP)</a>
     </div>
     <p class="small-note" style="margin-top:13px"><a id="latestNotes" href="https://github.com/10574084-cmd/VERITY-MCPE/releases" target="_blank" rel="noopener">Read release notes on GitHub ↗</a></p>
   </section>
