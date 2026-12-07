@@ -1,139 +1,246 @@
 <!doctype html>
-<html lang="es">
+<html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#14213d">
-<meta name="description" content="The Verity Mod — archive de descargas para Minecraft Bedrock.">
-<title>VERITYCRAFT // Download Archive</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#dceaf5">
+<meta name="description" content="The Verity Mod download archive for Minecraft Bedrock.">
+<title>The Verity Mod — Downloads</title>
 <style>
-:root{--navy:#14213d;--blue:#29496d;--paper:#f4f0df;--ink:#18263d;--lime:#c9ee79;--gold:#f4d27c;--muted:#70798a}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#c7d6df radial-gradient(#aabac6 1px,transparent 1px);background-size:9px 9px;color:var(--ink);font:14px Tahoma,Verdana,sans-serif}
-a{color:#174d84}a:hover{color:#a34328}.site{max-width:1120px;margin:22px auto;padding:10px;background:#edf0e5;border:1px solid #7f91a2;box-shadow:0 5px 0 #91a1ab,0 14px 30px #344c6255}
-.top{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:6px 9px;background:#dce2d8;border:1px solid #b1bcad;color:#526071;font-size:11px}
-.hero{padding:25px;background:linear-gradient(130deg,#0d1932,#24476d);color:white;border:4px ridge #879db0;position:relative;overflow:hidden}
-.hero:after{content:"✦  ·  ✧  ·  ✦  ·  ✧  ·  ✦";position:absolute;right:12px;bottom:10px;color:#c5d9ec;opacity:.35;font-size:19px;letter-spacing:7px}
-.brand{display:flex;align-items:center;gap:17px;position:relative;z-index:1}.logo{width:70px;height:70px;display:grid;place-items:center;flex:none;background:var(--lime);color:#17243c;border:4px ridge #fff5d6;font:bold 31px Georgia;text-shadow:2px 2px white}
-h1{margin:0;font: bold clamp(26px,5vw,44px) "Courier New",monospace;letter-spacing:2px;text-shadow:3px 3px #071022}.subtitle{margin:8px 0 0;color:#d5e5f2;letter-spacing:1.4px;font-size:12px}
-.badges{display:flex;gap:7px;flex-wrap:wrap;margin-top:18px;position:relative;z-index:1}.stamp{background:#f4f3e8;color:#1b3557;border:1px solid #dbe5ec;padding:4px 7px;font-size:10px;font-weight:bold;box-shadow:2px 2px #08152a}
-nav{display:flex;flex-wrap:wrap;background:#29496d;border:1px solid #12233e}nav a{padding:11px 15px;color:white;text-decoration:none;font-size:12px;font-weight:bold;border-right:1px solid #506d8f}nav a:hover{background:var(--lime);color:#17243c}
-.ticker{margin:12px 0;padding:8px 10px;background:#fff6ca;border:1px dashed #b99c49;color:#65501a;font: bold 12px "Courier New",monospace}.blink{animation:blink 1.1s steps(2,start) infinite}@keyframes blink{to{visibility:hidden}}
-.layout{display:grid;grid-template-columns:220px minmax(0,1fr);gap:14px}.panel,.section{background:var(--paper);border:1px solid #aaa792;box-shadow:2px 2px #c2c5b5;margin-bottom:13px}.panel-head{padding:8px 10px;background:linear-gradient(#3a5d83,#233e62);color:#fff;font:bold 13px "Courier New",monospace;letter-spacing:1px}.panel-body{padding:11px}.side-links{list-style:none;padding:0;margin:0}.side-links li{border-bottom:1px dotted #aaa}.side-links a{display:block;padding:7px 3px;text-decoration:none;font-size:12px;font-weight:bold}.side-links a:before{content:"» ";color:#b44f2e}.note{font-size:11px;line-height:1.6;color:#596477}.counter{display:flex;gap:3px;justify-content:center;margin:9px}.counter span{background:#14213d;color:var(--lime);padding:4px 5px;font:bold 13px "Courier New",monospace}
-main{min-width:0}.welcome{padding:14px;background:#fffdf2;border:1px solid #bdb69e;line-height:1.6}.welcome h2{margin:0 0 7px;color:#29496d;font: bold 19px "Courier New",monospace}.welcome p{margin:5px 0}
-.latest{margin-top:14px;background:#14213d;color:#f5f1df;border:4px ridge #8298ad}.latest-head{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap;padding:10px 12px;background:linear-gradient(90deg,#345a80,#14213d);border-bottom:1px solid #6d84a0}.latest-head h2{margin:0;font:bold 17px "Courier New",monospace}.latest-content{padding:13px}.meta{display:flex;gap:7px;align-items:center;flex-wrap:wrap;margin-bottom:9px}.tag{background:var(--lime);color:#18263d;padding:4px 8px;font-weight:bold;font-size:11px}.pill{border:1px solid #91a7c1;color:#dce8f2;padding:3px 7px;font-size:10px}.description{margin:8px 0 12px;color:#d3dfeb;font-size:12px;line-height:1.5;white-space:pre-line}
-.asset-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(205px,1fr));gap:9px}.asset{display:flex;flex-direction:column;gap:8px;padding:10px;background:#f5f1df;color:#17243c;border:1px solid #b7b29d;box-shadow:2px 2px #071020}.asset-name{font:bold 12px "Courier New",monospace;overflow-wrap:anywhere}.asset-info{display:flex;gap:7px;flex-wrap:wrap;color:#687183;font-size:10px}.kind{display:inline-block;padding:3px 6px;background:#e2e7e8;border:1px solid #84909f;font-size:10px;font-weight:bold}.kind.optimized{background:#e1f1bd;border-color:#91ad54}.kind.normal{background:#d9eaf7;border-color:#7da0bd}.download{display:inline-block;align-self:flex-start;padding:7px 11px;background:linear-gradient(#d9f79d,#a8d557);border:1px solid #68853c;box-shadow:2px 2px #83916d;color:#1a2a3c;text-decoration:none;font-size:11px;font-weight:bold}.download:hover{background:#fff0ad}
-.section{margin-top:15px}.section-head{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:10px 12px;background:linear-gradient(#e7e3d2,#d6d0b9);border-bottom:1px solid #b1aa91}.section-head h2{margin:0;color:#213e61;font:bold 17px "Courier New",monospace}.count{color:#657184;font:11px "Courier New",monospace}
-.toolbar{display:flex;gap:7px;flex-wrap:wrap;padding:10px;background:#f9f6e8;border-bottom:1px solid #c6c0aa}.filter{padding:6px 9px;border:1px solid #8f9bac;background:#e4e8e8;color:#273950;font-size:11px;font-weight:bold;cursor:pointer}.filter.active,.filter:hover{background:#29496d;color:white}.search{margin-left:auto;min-width:190px;max-width:280px;flex:1;padding:7px 9px;border:1px solid #9aa1a3;font-size:12px}
-#archive{padding:10px}.release{margin-bottom:10px;background:#fffdf2;border:1px solid #aaa58f}.release-head{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;padding:9px 10px;background:#e8e3d0;border-bottom:1px solid #c2bba6}.release-head strong{color:#203c5e;font:bold 13px "Courier New",monospace}.release-assets{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px;padding:9px}.old-asset{display:flex;justify-content:space-between;align-items:center;gap:9px;padding:8px;border:1px solid #d0cbb7;background:#faf8ec}.old-asset .file{min-width:0}.old-asset strong{display:block;font:bold 11px "Courier New",monospace;overflow-wrap:anywhere}.old-asset small{display:block;margin-top:4px;color:#727989;font-size:10px}.old-asset a{white-space:nowrap;padding:6px 8px;background:#29496d;color:white;text-decoration:none;font-size:10px;font-weight:bold}.old-asset a:hover{background:var(--lime);color:#17243c}
-.loading,.empty{padding:22px;text-align:center;color:#626d7b;font:12px "Courier New",monospace}.footer{margin-top:15px;padding:13px;background:#172641;color:#dce8f1;text-align:center;border:4px ridge #8298ad;font-size:11px;line-height:1.8}.footer a{color:var(--lime)}
-@media(max-width:720px){.site{margin:8px;padding:6px}.layout{grid-template-columns:1fr}.sidebar{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:9px}.brand{align-items:flex-start}.logo{width:58px;height:58px;font-size:25px}.hero{padding:19px 14px}nav a{padding:10px 11px}.search{min-width:100%;max-width:none}}
-@media(prefers-reduced-motion:reduce){.blink{animation:none}html{scroll-behavior:auto}}
+:root{color-scheme:light;--ink:#26384b;--blue:#315d83;--blue-dark:#244b70;--line:#c9d8e5;--paper:#fff;--bg:#edf3f8;--soft:#f3f7fb;--muted:#617487;--green:#26734b;--green-bg:#e8f5ed}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px Arial,Helvetica,sans-serif;line-height:1.7}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{width:min(960px,calc(100% - 28px));margin:28px auto}
+header,.panel,footer{background:var(--paper);border:1px solid var(--line);border-radius:8px}
+header{padding:18px 22px;margin-bottom:14px}
+.brand{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.brand-main{display:flex;align-items:center;gap:13px}
+.logo{width:48px;height:48px;display:grid;place-items:center;flex:none;border-radius:9px;background:linear-gradient(145deg,#315d83,#5d85a8);color:#fff;font:bold 23px Georgia,serif;box-shadow:inset 0 0 0 1px #ffffff55}
+h1{font-size:27px;line-height:1.2;margin:0;color:var(--blue-dark);letter-spacing:.3px}
+.subtitle{margin:3px 0 0;color:var(--muted);font-size:12px;letter-spacing:.7px}
+.status{font-size:12px;color:var(--green);background:var(--green-bg);border:1px solid #c5e4d0;border-radius:20px;padding:4px 10px}
+nav{display:flex;gap:18px;border-top:1px solid #e2eaf0;margin-top:15px;padding-top:11px;flex-wrap:wrap}
+nav a{color:var(--blue);font-weight:bold;font-size:13px}
+.panel{padding:22px;margin-bottom:14px;scroll-margin-top:14px}
+h2{font-size:20px;color:#2d5578;margin:0 0 8px}
+h3{font-size:16px;color:var(--blue);margin:18px 0 5px}
+p{margin:8px 0}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:22px;align-items:center}
+.hero-art{width:100%;aspect-ratio:4/3;overflow:hidden;background:linear-gradient(145deg,#f4f8fb,#e5eef5);border:1px solid #e1e9ef;border-radius:7px;display:grid;place-items:center;position:relative}
+.hero-art:before,.hero-art:after{content:"";position:absolute;border-radius:50%;border:1px solid #b5cada}
+.hero-art:before{width:190px;height:190px}
+.hero-art:after{width:238px;height:238px}
+.art-mark{position:relative;z-index:1;width:116px;height:116px;border-radius:24px;background:linear-gradient(145deg,#315d83,#244b70);display:grid;place-items:center;color:#fff;font:bold 66px Georgia,serif;box-shadow:0 15px 34px #315d8338,inset 0 0 0 2px #ffffff55}
+.art-caption{position:absolute;bottom:12px;left:12px;right:12px;text-align:center;color:#617487;font-size:11px;letter-spacing:1.5px}
+.tagline{color:var(--muted);margin-top:5px}
+.notice{background:var(--soft);border-left:4px solid #6c91b3;padding:12px 14px;margin-top:14px;border-radius:0 5px 5px 0}
+.small-note{font-size:13px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.download-card{border:1px solid #dce6ee;border-radius:7px;padding:14px;background:#fbfdff;display:flex;flex-direction:column;gap:8px;min-width:0}
+.download-card strong{display:block;color:var(--blue);overflow-wrap:anywhere;font-size:13px;line-height:1.45}
+.file-meta{display:flex;gap:7px;align-items:center;flex-wrap:wrap;color:var(--muted);font-size:12px}
+.chip{display:inline-block;border:1px solid #d4e0e9;border-radius:20px;padding:2px 8px;background:#f4f8fb;color:#4c657d;font-size:11px;font-weight:bold}
+.chip.optimized{background:#edf7f1;border-color:#cbe7d5;color:#2c754f}
+.chip.normal{background:#eff5fb;border-color:#ccdeef;color:#315d83}
+.download{display:inline-flex;align-items:center;justify-content:center;gap:7px;align-self:flex-start;background:#315d83;color:#fff;border:1px solid #244b70;border-radius:5px;padding:8px 12px;font-size:12px;font-weight:bold}
+.download:hover{background:#244b70;text-decoration:none}
+.section-heading{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+.section-heading h2{margin:0}
+.count{font-size:12px;color:var(--muted)}
+.toolbar{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 15px}
+.filter{border:1px solid #c8d8e5;border-radius:20px;background:#f5f9fc;color:#315d83;padding:6px 12px;font-size:12px;font-weight:bold;cursor:pointer}
+.filter.active,.filter:hover{background:#315d83;color:#fff;border-color:#315d83}
+.search{flex:1;min-width:190px;padding:8px 11px;border:1px solid #c9d8e5;border-radius:5px;background:#fff;color:var(--ink);font:13px Arial,sans-serif}
+.release-list{display:grid;gap:10px}
+.release{border:1px solid #dce6ee;border-radius:7px;background:#fbfdff;overflow:hidden}
+.release summary{padding:12px 14px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;list-style:none}
+.release summary::-webkit-details-marker{display:none}
+.release summary:after{content:"+";color:#597c9b;font-size:18px;font-weight:bold;margin-left:auto}
+.release[open] summary:after{content:"−"}
+.release-title{color:var(--blue);font-weight:bold;font-size:14px}
+.release-sub{color:var(--muted);font-size:12px}
+.release-assets{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;padding:0 12px 12px}
+.archive-file{min-width:0;display:flex;flex-direction:column;gap:7px;border:1px solid #e0e8ee;border-radius:6px;padding:11px;background:#fff}
+.archive-file strong{color:#315d83;font-size:12px;line-height:1.45;overflow-wrap:anywhere}
+.archive-file .download{align-self:flex-start}
+.loading,.empty{padding:20px;text-align:center;color:var(--muted);font-size:13px;background:#f7fafc;border:1px dashed #d5e1ea;border-radius:6px}
+footer{padding:13px 18px;text-align:center;color:#718194;font-size:12px}
+footer a{font-weight:bold}
+@media(max-width:650px){.hero,.grid,.release-assets{grid-template-columns:1fr}.wrap{margin:14px auto}header,.panel{padding:17px}nav{gap:12px}.hero-art{max-height:260px}.brand{align-items:flex-start}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<div class="site">
-  <div class="top"><span>WWW.VERITYCRAFT.ARCHIVE // EST. 2026</span><span>OLD-SCHOOL STYLE · REAL DOWNLOADS</span></div>
-  <header class="hero">
-    <div class="brand"><div class="logo">V!</div><div><h1>VERITYCRAFT</h1><p class="subtitle">THE VERITY MOD · DOWNLOAD ARCHIVE</p></div></div>
-    <div class="badges"><span class="stamp">BEDROCK EDITION</span><span class="stamp">NORMAL + OPTIMIZED</span><span class="stamp">VERSION ARCHIVE</span></div>
+<main class="wrap">
+  <header>
+    <div class="brand">
+      <div class="brand-main">
+        <div class="logo" aria-hidden="true">V</div>
+        <div>
+          <h1>The Verity Mod</h1>
+          <p class="subtitle">MINECRAFT BEDROCK · DOWNLOAD ARCHIVE</p>
+        </div>
+      </div>
+      <span class="status">● RELEASE ARCHIVE</span>
+    </div>
+    <nav aria-label="Main navigation">
+      <a href="#home">HOME</a>
+      <a href="#latest">LATEST VERSION</a>
+      <a href="#versions">ALL VERSIONS</a>
+      <a href="https://github.com/10574084-cmd/VERITY-MCPE/releases" target="_blank" rel="noopener">GITHUB RELEASES ↗</a>
+    </nav>
   </header>
-  <nav><a href="#home">HOME</a><a href="#latest">LATEST DOWNLOAD</a><a href="#versions">ALL VERSIONS</a><a href="https://github.com/10574084-cmd/VERITY-MCPE/releases" target="_blank" rel="noopener">GITHUB RELEASES ↗</a></nav>
-  <div class="ticker"><span class="blink">★ NEW ★</span> Welcome to the VerityCraft archive — every published GitHub Release appears here automatically.</div>
-  <div class="layout" id="home">
-    <aside class="sidebar">
-      <section class="panel"><div class="panel-head">/ NAVIGATION</div><div class="panel-body"><ul class="side-links">
-        <li><a href="#latest">Download latest</a></li><li><a href="#versions">Browse old versions</a></li><li><a href="#versions" data-filter-link="Normal">Normal builds</a></li><li><a href="#versions" data-filter-link="Optimized">Optimized builds</a></li><li><a href="https://github.com/10574084-cmd/VERITY-MCPE/releases" target="_blank" rel="noopener">Release notes</a></li>
-      </ul></div></section>
-      <section class="panel"><div class="panel-head">/ ARCHIVE STATUS</div><div class="panel-body"><div class="note">The list is read directly from GitHub Releases. New attachments appear here without editing this page.</div><div class="counter"><span id="releaseCount">--</span><span>R</span><span>E</span><span>L</span></div><div class="note">Releases: <b id="releaseStat">Loading…</b><br>Files: <b id="assetStat">Loading…</b><br>Latest: <b id="latestStat">Checking…</b></div></div></section>
-      <section class="panel"><div class="panel-head">/ QUICK INFO</div><div class="panel-body note">Choose the regular build or optimized build for your Minecraft version. Every button links to the original file attached to its GitHub Release.</div></section>
-    </aside>
-    <main>
-      <section class="welcome"><h2>Welcome to the Verity Mod archive!</h2><p>This is the home for The Verity Mod versions. Grab the newest build or dig through older releases. Normal and optimized files are listed separately.</p><p><b>Tip:</b> use the filters to find a specific build. Downloads come directly from GitHub.</p></section>
-      <section class="latest" id="latest"><div class="latest-head"><h2>★ LATEST RELEASE</h2><span class="status" id="latestDate">Loading latest version…</span></div><div class="latest-content" id="latestContent"><div class="loading">Connecting to the release server…</div></div></section>
-      <section class="section" id="versions"><div class="section-head"><h2>VERSION ARCHIVE</h2><span class="count" id="archiveCount">Loading archive…</span></div>
-        <div class="toolbar"><button class="filter active" data-filter="All" type="button">ALL FILES</button><button class="filter" data-filter="Normal" type="button">NORMAL</button><button class="filter" data-filter="Optimized" type="button">OPTIMIZED</button><button class="filter" data-filter="Extras" type="button">EXTRAS</button><input class="search" id="search" type="search" placeholder="Search version or filename…" aria-label="Search versions"></div>
-        <div id="archive"><div class="loading">Loading all published versions…</div></div>
-      </section>
-    </main>
-  </div>
-  <footer class="footer">VERITYCRAFT DOWNLOAD ARCHIVE · MADE FOR THE VERITY MOD COMMUNITY<br>Files hosted by <a href="https://github.com/10574084-cmd/VERITY-MCPE/releases" target="_blank" rel="noopener">GitHub Releases</a> · <a href="https://github.com/10574084-cmd/VERITY-MCPE" target="_blank" rel="noopener">Source repository</a><br>Best viewed with a browser that remembers the 2000s. <span class="blink">█</span></footer>
-</div>
+
+  <section class="panel hero" id="home">
+    <div>
+      <h2>Welcome to The Verity Mod</h2>
+      <p class="tagline">Your place to find every published Verity build.</p>
+      <p>Download the latest version or browse the archive to find an older release. Normal and optimized builds are shown separately whenever they are available.</p>
+      <div class="notice">The download list is connected to GitHub Releases. New published versions and their attached files appear here automatically.</div>
+    </div>
+    <div class="hero-art" aria-label="Verity Mod graphic">
+      <div class="art-mark">V!</div>
+      <div class="art-caption">VERITY · BEDROCK EDITION</div>
+    </div>
+  </section>
+
+  <section class="panel" id="latest">
+    <div class="section-heading">
+      <h2>Latest version</h2>
+      <span class="count" id="latestDate">Loading…</span>
+    </div>
+    <div id="latestMeta" class="file-meta"></div>
+    <div id="latestDescription" class="small-note"></div>
+    <div id="latestAssets" class="grid" style="margin-top:14px">
+      <div class="loading">Connecting to GitHub Releases…</div>
+    </div>
+    <p class="small-note" style="margin-top:13px"><a id="latestNotes" href="https://github.com/10574084-cmd/VERITY-MCPE/releases" target="_blank" rel="noopener">Read release notes on GitHub ↗</a></p>
+  </section>
+
+  <section class="panel" id="versions">
+    <div class="section-heading">
+      <h2>Version archive</h2>
+      <span class="count" id="archiveCount">Loading archive…</span>
+    </div>
+    <div class="toolbar">
+      <button class="filter active" data-filter="All" type="button">All files</button>
+      <button class="filter" data-filter="Normal" type="button">Normal</button>
+      <button class="filter" data-filter="Optimized" type="button">Optimized</button>
+      <button class="filter" data-filter="Extras" type="button">Extras</button>
+      <input class="search" id="search" type="search" placeholder="Search version or filename…" aria-label="Search versions">
+    </div>
+    <div id="archive" class="release-list"><div class="loading">Loading published versions…</div></div>
+  </section>
+
+  <section class="panel" id="about">
+    <h2>About these downloads</h2>
+    <p>Each download button points to the original file attached to its GitHub Release. Choose the build marked <strong>Normal</strong> or <strong>Optimized</strong> according to your preference and Minecraft version.</p>
+    <p class="small-note">This archive displays published releases only. The historical “Claude” test entry is intentionally omitted from this page.</p>
+  </section>
+
+  <footer>THE VERITY MOD · DOWNLOAD ARCHIVE<br>Files are hosted by <a href="https://github.com/10574084-cmd/VERITY-MCPE/releases" target="_blank" rel="noopener">GitHub Releases</a>.</footer>
+</main>
+
 <script>
 (function(){
 "use strict";
 const API="https://api.github.com/repos/10574084-cmd/VERITY-MCPE";
 const RELEASES_PAGE="https://github.com/10574084-cmd/VERITY-MCPE/releases";
+const HIDDEN_TAGS=new Set(["claude"]);
+const HIDDEN_NAMES=new Set(["pkflveritytouse"]);
+const HIDDEN_ASSETS=new Set(["the-verity-mod-2.0.106-bedrock-port.mcaddon.zip"]);
 let allReleases=[],latestRelease=null,activeFilter="All";
-const $=function(id){return document.getElementById(id);};
-function esc(v){return String(v==null?"":v).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
-function url(v){try{const u=new URL(v);return u.protocol==="https:"&&u.hostname==="github.com"?u.href:"#";}catch(e){return "#";}}
-function date(v){if(!v)return "Date not available";const d=new Date(v);return isNaN(d.getTime())?"Date not available":d.toLocaleDateString("en-US",{year:"numeric",month:"short",day:"numeric"});}
+const $=id=>document.getElementById(id);
+function esc(v){return String(v==null?"":v).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+function safeUrl(v){try{const u=new URL(v);return u.protocol==="https:"&&u.hostname==="github.com"?u.href:"#";}catch(e){return "#";}}
+function date(v){if(!v)return "Date unavailable";const d=new Date(v);return isNaN(d.getTime())?"Date unavailable":d.toLocaleDateString("en-US",{year:"numeric",month:"short",day:"numeric"});}
 function size(v){const n=Number(v||0);return n>=1048576?(n/1048576).toFixed(1)+" MB":Math.round(n/1024)+" KB";}
 function kind(a){const n=String(a.name||"").toLowerCase();return n.includes("optimized")?"Optimized":n.includes("normal")?"Normal":"Extras";}
 function mc(a){const m=String(a.name||"").match(/minecraft[-_ ]?(26\.\d+)/i);return m?"Minecraft "+m[1]:"";}
-function assets(r){return Array.isArray(r.assets)?r.assets:[];}
-function card(a){
- const k=kind(a),v=mc(a),u=url(a.browser_download_url);
- return '<article class="asset"><div><span class="kind '+k.toLowerCase()+'">'+(k==="Extras"?"EXTRA FILE":k.toUpperCase())+'</span></div><div class="asset-name">'+esc(a.name)+'</div><div class="asset-info">'+(v?'<span>'+esc(v)+'</span>':'')+'<span>'+esc(size(a.size))+'</span><span>'+esc(a.download_count||0)+' downloads</span></div><a class="download" href="'+esc(u)+'" target="_blank" rel="noopener">↓ DOWNLOAD FILE</a></article>';
+function cleanAssets(r){return (Array.isArray(r.assets)?r.assets:[]).filter(a=>!HIDDEN_ASSETS.has(String(a.name||"").toLowerCase()));}
+function isHiddenRelease(r){return HIDDEN_TAGS.has(String(r.tag_name||"").toLowerCase())||HIDDEN_NAMES.has(String(r.name||"").toLowerCase());}
+function chip(k){return '<span class="chip '+k.toLowerCase()+'">'+esc(k)+'</span>';}
+function latestCard(a){
+ const k=kind(a),v=mc(a);
+ return '<article class="download-card">'+chip(k)+'<strong>'+esc(a.name)+'</strong><div class="file-meta">'+(v?'<span>'+esc(v)+'</span>':'')+'<span>'+esc(size(a.size))+'</span><span>'+esc(a.download_count||0)+' downloads</span></div><a class="download" href="'+esc(safeUrl(a.browser_download_url))+'" target="_blank" rel="noopener">↓ Download file</a></article>';
 }
-function desc(r){const t=String(r.body||"").replace(/[#*_]/g,"").trim();return !t?"No release notes were added for this version.":t.length>240?t.slice(0,237)+"…":t;}
-function filtered(r){
+function description(r){
+ const text=String(r.body||"").replace(/[#*_\x60]/g,"").trim();
+ return !text?"No release notes were added for this version.":text.length>300?text.slice(0,297)+"…":text;
+}
+function visibleAssets(r){
  const q=$("search").value.trim().toLowerCase();
- return assets(r).filter(function(a){const k=kind(a),type=activeFilter==="All"||(activeFilter==="Extras"?k==="Extras":k===activeFilter),text=[a.name,r.name,r.tag_name].join(" ").toLowerCase();return type&&(!q||text.includes(q));});
+ return cleanAssets(r).filter(a=>{
+  const k=kind(a),type=activeFilter==="All"||(activeFilter==="Extras"?k==="Extras":k===activeFilter);
+  const hay=[a.name,r.name,r.tag_name].join(" ").toLowerCase();
+  return type&&(!q||hay.includes(q));
+ });
 }
 function renderLatest(){
- if(!latestRelease){$("latestContent").innerHTML='<div class="empty">No published release found. <a href="'+RELEASES_PAGE+'">Open GitHub Releases</a>.</div>';return;}
- const aa=assets(latestRelease);
+ if(!latestRelease){
+  $("latestAssets").innerHTML='<div class="empty">No published release found. <a href="'+RELEASES_PAGE+'">Open GitHub Releases</a>.</div>';
+  return;
+ }
+ const aa=cleanAssets(latestRelease);
  $("latestDate").textContent="Published "+date(latestRelease.published_at);
- $("latestStat").textContent=latestRelease.tag_name||latestRelease.name||"Latest";
- $("latestContent").innerHTML='<div class="meta"><span class="tag">'+esc(latestRelease.name||latestRelease.tag_name)+'</span><span class="pill">TAG: '+esc(latestRelease.tag_name)+'</span><span class="pill">'+aa.length+' FILES</span></div><div class="description">'+esc(desc(latestRelease))+'</div><div class="asset-grid">'+(aa.length?aa.map(card).join(""):'<div class="empty">No downloadable files in this release.</div>')+'</div><p style="margin:12px 0 0;font-size:11px"><a style="color:#c9ee79" href="'+esc(url(latestRelease.html_url))+'" target="_blank" rel="noopener">View release notes on GitHub ↗</a></p>';
+ $("latestMeta").innerHTML='<span class="chip">'+esc(latestRelease.name||latestRelease.tag_name)+'</span><span class="chip">TAG '+esc(latestRelease.tag_name)+'</span><span class="chip">'+aa.length+' files</span>';
+ $("latestDescription").textContent=description(latestRelease);
+ $("latestAssets").innerHTML=aa.length?aa.map(latestCard).join(""):'<div class="empty">This release has no downloadable attachments.</div>';
+ $("latestNotes").href=safeUrl(latestRelease.html_url);
 }
 function renderArchive(){
- const list=allReleases.slice().sort(function(a,b){return new Date(b.published_at||b.created_at||0)-new Date(a.published_at||a.created_at||0);});
- let total=0,html="";
- list.forEach(function(r){
-  const aa=filtered(r);if(!aa.length)return;total+=aa.length;
-  const rows=aa.map(function(a){const k=kind(a),v=mc(a);return '<div class="old-asset"><div class="file"><strong>'+esc(a.name)+'</strong><small>'+esc(k)+' · '+esc(v||"Release attachment")+' · '+esc(size(a.size))+'</small></div><a href="'+esc(url(a.browser_download_url))+'" target="_blank" rel="noopener">DOWNLOAD</a></div>';}).join("");
-  html+='<article class="release"><div class="release-head"><strong>'+esc(r.name||r.tag_name||"Untitled release")+'</strong><span class="count">TAG '+esc(r.tag_name)+' · '+date(r.published_at)+' · '+aa.length+' FILES · <a href="'+esc(url(r.html_url))+'" target="_blank" rel="noopener">NOTES ↗</a></span></div><div class="release-assets">'+rows+'</div></article>';
+ const sorted=allReleases.slice().sort((a,b)=>new Date(b.published_at||b.created_at||0)-new Date(a.published_at||a.created_at||0));
+ let count=0,html="";
+ sorted.forEach(r=>{
+  const aa=visibleAssets(r);if(!aa.length)return;count+=aa.length;
+  const files=aa.map(a=>{
+   const k=kind(a),v=mc(a);
+   return '<article class="archive-file">'+chip(k)+'<strong>'+esc(a.name)+'</strong><div class="file-meta">'+(v?'<span>'+esc(v)+'</span>':'')+'<span>'+esc(size(a.size))+'</span><span>'+esc(a.download_count||0)+' downloads</span></div><a class="download" href="'+esc(safeUrl(a.browser_download_url))+'" target="_blank" rel="noopener">↓ Download</a></article>';
+  }).join("");
+  html+='<details class="release"><summary><span class="release-title">'+esc(r.name||r.tag_name||"Untitled release")+'</span><span class="release-sub">TAG '+esc(r.tag_name)+' · '+date(r.published_at)+' · '+aa.length+' files</span></summary><div class="release-assets">'+files+'</div><div style="padding:0 13px 12px"><a class="small-note" href="'+esc(safeUrl(r.html_url))+'" target="_blank" rel="noopener">View release notes ↗</a></div></details>';
  });
  $("archive").innerHTML=html||'<div class="empty">No matching files. Try another filter or search.</div>';
- $("archiveCount").textContent=total+" matching files";
+ $("archiveCount").textContent=count+" downloadable files";
 }
-async function allPublished(){
+async function getAllReleases(){
  const list=[];
  for(let p=1;p<=5;p++){
   const res=await fetch(API+"/releases?per_page=100&page="+p,{headers:{"Accept":"application/vnd.github+json"}});
   if(!res.ok)throw new Error("GitHub API "+res.status);
   const data=await res.json();if(!Array.isArray(data))throw new Error("Invalid release list");
-  list.push.apply(list,data);if(data.length<100)break;
+  list.push(...data);if(data.length<100)break;
  }
- return list.filter(function(r){return !r.draft;});
+ return list.filter(r=>!r.draft&&!isHiddenRelease(r));
 }
 async function load(){
  try{
-  const res=await fetch(API+"/releases/latest",{headers:{"Accept":"application/vnd.github+json"}});
-  if(res.ok)latestRelease=await res.json();
-  allReleases=await allPublished();
-  if(latestRelease&&!allReleases.some(function(r){return r.id===latestRelease.id;}))allReleases.unshift(latestRelease);
-  $("releaseCount").textContent=String(allReleases.length).padStart(2,"0");
-  $("releaseStat").textContent=allReleases.length;
-  $("assetStat").textContent=allReleases.reduce(function(n,r){return n+assets(r).length;},0);
+  allReleases=await getAllReleases();
+  const latestRes=await fetch(API+"/releases/latest",{headers:{"Accept":"application/vnd.github+json"}});
+  if(latestRes.ok){
+   const candidate=await latestRes.json();
+   if(!candidate.draft&&!isHiddenRelease(candidate))latestRelease=candidate;
+  }
+  if(!latestRelease)latestRelease=allReleases[0]||null;
+  if(latestRelease&&!allReleases.some(r=>r.id===latestRelease.id))allReleases.unshift(latestRelease);
   renderLatest();renderArchive();
- }catch(e){
+ }catch(error){
   $("latestDate").textContent="Connection unavailable";
-  $("latestContent").innerHTML='<div class="empty">Could not load the live archive. <a href="'+RELEASES_PAGE+'">Download directly from GitHub Releases ↗</a></div>';
-  $("archive").innerHTML='<div class="empty">The release API is temporarily unavailable. <a href="'+RELEASES_PAGE+'">Open all releases on GitHub</a>.</div>';
-  $("releaseStat").textContent="Unavailable";$("assetStat").textContent="Unavailable";$("archiveCount").textContent="Live archive unavailable";$("releaseCount").textContent="--";
+  $("latestAssets").innerHTML='<div class="empty">Could not load the live archive. <a href="'+RELEASES_PAGE+'">Download directly from GitHub Releases ↗</a>.</div>';
+  $("archive").innerHTML='<div class="empty">The GitHub release service is temporarily unavailable. <a href="'+RELEASES_PAGE+'">Open all releases on GitHub</a>.</div>';
+  $("archiveCount").textContent="Archive unavailable";
  }
 }
-document.querySelectorAll("[data-filter]").forEach(function(b){b.addEventListener("click",function(){activeFilter=b.getAttribute("data-filter");document.querySelectorAll("[data-filter]").forEach(function(x){x.classList.toggle("active",x===b);});renderArchive();});});
-document.querySelectorAll("[data-filter-link]").forEach(function(a){a.addEventListener("click",function(){activeFilter=a.getAttribute("data-filter-link");document.querySelectorAll("[data-filter]").forEach(function(b){b.classList.toggle("active",b.getAttribute("data-filter")===activeFilter);});renderArchive();});});
+document.querySelectorAll("[data-filter]").forEach(b=>b.addEventListener("click",()=>{
+ activeFilter=b.getAttribute("data-filter");
+ document.querySelectorAll("[data-filter]").forEach(x=>x.classList.toggle("active",x===b));
+ renderArchive();
+}));
 $("search").addEventListener("input",renderArchive);
 load();
 })();
 </script>
 </body>
 </html>
-<!-- Initial GitHub Pages deployment trigger -->
-
-<!-- Pages deployment refresh -->
